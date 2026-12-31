@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | SD DESIGNER STUDIO</title>
+  <meta name="description" content="SD DESIGNER STUDIO - Interior design studio in Surat, Gujarat. Transform your space into a masterpiece with our expert residential design, space planning, and 3D visualization services.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Us | SD DESIGNER STUDIO">
+  <meta property="og:description" content="SD DESIGNER STUDIO - Interior design studio in Surat, Gujarat. Transform your space into a masterpiece with our expert residential design, space planning, and 3D visualization services.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sd-designer-studio/about.html">
+  <meta property="og:image" content="https://sd-designer-studio/logo.svg">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with Design Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2C3E50',
+            secondary: '#ECF0F1',
+            accent: '#E74C3C',
+            surface: '#FAFAFA',
+            ink: '#2C3E50',
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Compact Inline SVG Icon -->
+        <svg class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">SD DESIGNER STUDIO</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-primary hover:text-actransition transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 border-b-2 border-accent transition-colors hover:text-accent">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-accent transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:093162 78481" class="inline-flex items-center px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent hover:text-white transition-colors">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-accent text-white text-sm font-medium rounded-full hover:bg-primary/90 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================= MOBILE HAMBURGER & DRAWER ============================= -->
+  <div class="mobile-menu-overlay fixed inset-0 bg-black/40 hidden z-40" id="mobileOverlay"></div>
+  <nav class="mobile-menu fixed inset-y-0 right-0 w-80 bg-white z-50 hidden" id="mobileMenu">
+    <div class="p-6 flex flex-col gap-4">
+      <a href="index.html" class="text-primary text-xl font-bold">Home</a>
+      <a href="about.html" class="text-slate-600 hover:text-accent">About</a>
+      <a href="services.html" class="text-slate-600 hover:text-accent">Services</a>
+      <a href="reviews.html" class="text-slate-600 hover:text-accent">Reviews</a>
+      <a href="contact.html" class="text-slate-600 hover:text-accent">Contact</a>
+      <div class="mt-auto flex gap-2">
+        <a href="tel:093162 78481" class="flex-1 inline-flex items-center px-3 py-1.5 border border-accent text-accent text-sm rounded-full hover:bg-accent hover:text-white transition-colors">
+          Call Now
+        </a>
+        <a href="contact.html" class="flex-1 inline-flex items-center px-3 py-1.5 bg-accent text-white text-sm rounded-full hover:bg-primary/90 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </nav>
+  <button class="mobile-menu-toggle fixed top-6 left-6 z-50 p-2 hover:bg-slate-100 transition-colors" aria-label="Open menu" id="mobileToggle">
+    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+
+  <!-- ============================= HERO BANNER ============================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-secondary relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <!-- Story Tag -->
+        <p class="inline-block mb-6 px-4 py-2 bg-primary text-white text-sm font-medium rounded-full tracking-wider">
+          Interior Design Studio
+        </p>
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-primary leading-none mb-6">
+          Transform Your Space<br>
+          Into a Masterpiece
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          At SD DESIGNER STUDIO, we believe your home should be as unique as you are. 
+          From concept to completion, we turn your vision into a living work of art.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= BUSINESS STORY & MISSION ============================= -->
+  <main class="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">Our Story</h2>
+        <p class="text-slate-600 leading-relaxed space-y-4">
+          SD DESIGNER STUDIO was founded with a simple mission: to create interior spaces that 
+          reflect the personality and lifestyle of each client. Based in Surat, Gujarat, 
+          we’ve been transforming homes since our inception, blending functionality with 
+          sophisticated aesthetics.
+        </p>
+        <p class="text-slate-600 leading-relaxed">
+          Every project begins with understanding your story. We listen, we analyze, 
+          and we design spaces that don’t just look beautiful—they feel like home.
+        </p>
+        <blockquote class="mt-8 pl-8 border-l-4 border-accent italic text-slate-600 qd:mb-4 qd:pb-4">
+          "Your home is your story. We help you write it beautifully."
+        </blockquote>
+      </div>
+
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">Our Approach</h2>
+        <ul class="space-y-3 text-slate-600 leading-relaxed">
+          <li class="flex items-start gap-3">
+            <svg class="h-5 w-5 text-primary flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9 18c-1.66 0-3-1.34-3-3V6c0-1.66 1.34-3 3-3h2c1.66 0 3 1.34 3 3v7h4V6c0-2.78-2.22-5-5-5s-5 2.22-5 5v7h4zm-4-4c.894-1.384 2.257-1.384 3.151 0l5.647 9.886c.528.093.662.306.662.575v2h-11.295v-2c0-.269.134-.416.333-.532l5.646-9.886c.894-1.556.706-3.06-.307-4.232z"/>
+            </svg>
+            <div>
+              <h3 class="font-medium text-primary mb-1">Client-First Philosophy</h3>
+              <p>Your vision guides every decision. We collaborate closely to ensure the final design exceeds your expectations.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="h-5 w-5 text-primary flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9 18c-1.66 0-3-1.34-3-3V6c0-1.66 1.34-3 3-3h2c1.66 0 3 1.34 3 3v7h4V6c0-2.78-2.22-5-5-5s-5 2.22-5 5v7h4zm-4-4c.894-1.384 2.257-1.384 3.151 0l5.647 9.886c.528.093.662.306.662.575v2h-11.295v-2c0-.269.134-.416.333-.532l5.646-9.886c.894-1.556.706-3.06-.307-4.232z"/>
+            </svg>
+            <div>
+              <h3 class="font-medium text-primary mb-1">End-to-End Transparency</h3>
+              <p>From initial consultation to final reveal, we keep you informed at every stage with clear communication and realistic timelines.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============================= HYGiene, QUALITY & CRAFTSMANSHIP GRID ============================= -->
+  <section class="py-24 md:py-32 bg-secondary">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Quality & Craftsmanship</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">We uphold the highest standards of quality in every project, ensuring your space is not only beautiful but built to last.</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="group p-6 rounded-2xl bg-white shadow-lg transition-all hover:shadow-xl hover:-translate-y-1">
+          <div class="h-12 w-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Precision Planning</h3>
+          <p class="text-slate-600">Optimized layouts that maximize flow and functionality in every room.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group p-6 rounded-2xl bg-white shadow-lg transition-all hover:shadow-xl hover:-translate-y-1">
+          <div class="h-12 w-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 10l2 2 4-4m6 2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Color Expertise</h3>
+          <p class="text-slate-600">Expert palettes that set the right mood and enhance your home's value.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group p-6 rounded-2xl bg-white shadow-lg transition-all hover:shadow-xl hover:-translate-y-1">
+          <div class="h-12 w-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+              <line x1="9" y1="9" x2="9.01" y2="9"/>
+              <line x1="15" y1="9" x2="15.01" y2="9"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">3D Visualization</h3>
+          <p class="text-slate-600">Photorealistic renderings so you can preview before construction begins.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="group p-6 rounded-2xl bg-white shadow-lg transition-all hover:shadow-xl hover:-translate-y-1">
+          <div class="h-12 w-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21 16V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8l4 4h14z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Material Sourcing</h3>
+          <p class="text-slate-600">Curated finishes and furnishings within your specified budget.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TEAM & FACILITY OVERVIEW ============================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Our Team & Facility</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">A dedicated team working in a space designed for creativity and precision.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold text-primary mb-6">Our Team</h3>
+          <p class="text-slate-600 leading-relaxed space-y-4">
+            Our team operates with a client-centric approach, focusing on delivering 
+            exceptional results through collaboration and expertise.
+          </p>
+          <div>
+            <h4 class="font-medium text-primary mb-2">Lead Specialist</h4>
+            <p class="text-slate-600">Guiding every project from concept to completion with creative vision and technical expertise.</p>
+          </div>
+          <div class="mt-4">
+            <h4 class="font-medium text-primary mb-2">Client Care Team</h4>
+            <p class="text-slate-600">Ensuring your experience is seamless, responsive, and stress-free from day one.</p>
+          </div>
+          <div class="mt-4">
+            <h4 class="font-medium text-primary mb-2">Operations</h4>
+            <p class="text-slate-600">Managing timelines, resources, and coordination to keep your project on track.</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl font-bold text-primary mb-6">Our Facility</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Our studio in Surat provides a inspiring environment where creativity meets 
+            functionality. Designed to foster collaboration, our space features dedicated 
+            zones for concept development, client consultations, and 3D visualization.
+          </p>
+          <div class="mt-6 pt-6 border-t border-slate-200">
+            <h4 class="font-medium text-primary mb-2">Location</h4>
+            <p class="text-slate-600 text-sm">702,703, Avadh Kontina, VIP Rd, near Luthra circle, Vesu, Surat, Gujarat 395007</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CTA SECTION ============================= -->
+  <section class="py-24 md:py-32 bg-primary text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Transform Your Space?</h2>
+      <p class="text-slate-200 mb-8 max-w-2xl mx-auto">Let's start your design journey today. Contact us to schedule a consultation.</p>
+      <div class="gap-4 flex flex-col md:flex-row justify-center">
+        <a href="services.html" class="flex-1 inline-flex items-center px-6 py-3 border border-white text-white text-sm font-medium rounded-full hover:bg-white hover:text-primary transition-colors">
+          Explore Services
+        </a>
+        <a href="contact.html" class="flex-1 inline-flex items-center px-6 py-3 bg-white text-primary text-sm font-medium rounded-full hover:bg-opacity-90 transition-colors">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= IDENTICAL FOOTER ============================= -->
+  <footer class="bg-primary text-white py-20 md:py-24 border-t border-slate-900/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-bold">SD DESIGNER STUDIO</span>
+          </div>
+          <p class="text-slate-300 text-sm">Transforming spaces into masterpieces with personalized design solutions for homes and apartments in Surat and beyond.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-medium mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-white transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="font-medium mb-4">Services</h4>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li><a href="services.html#residential" class="hover:text-white transition-colors">Residential Design</a></li>
+            <li><a href="services.html#space-planning" class="hover:text-white transition-colors">Space Planning</a></li>
+            <li><a href="services.html#color" class="hover:text-white transition-colors">Color Consultation</a></li>
+            <li><a href="services.html#3d" class="hover:text-white transition-colors">3D Visualization</a></li>
+            <li><a href="services.html#materials" class="hover:text-white transition-colors">Material Sourcing</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-medium mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M2 3c1.3 0 2.4.7 3.2 1.8L12 18l7-5c.8-.9 1.2-2.1 1.8-3.3s.5-2.2-1.8-3.2L20 3c-1.3 0-2.4.7-3.2 1.8L12 6l-7 5z"/>
+              </svg>
+              <span>702,703, Avadh Kontina</span>
+              <span>VIP Rd, Surat</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 21l4.92-7.69c.58-.15 1.13-.27 1.68-.42a2 2 0 0 1 2.11.25zM7 10l5 5L20 4H2v6l-8 4-5-5L7 10z"/>
+              </svg>
+              <span>093162 78481</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M2 4.6C2 3.7 2.7 3 3.6 3h8.8c.9 0 1.6.7 1.6 1.6v.6L18 13.5V4.6H2zM8.4 13.5h7.2c.7 0 1.2.5 1.2 1.2v3.6c0 .7-.5 1.2-1.2 1.2h-7.2v-3.6zm.6-7.8c0-1.1.9-2 2-2h5.6c1.1 0 2 .9 2 2v6.8c0 1.1-.9 2-2 2h-5.6c-1.1 0-2-.9-2-2V4.6z"/>
+              </svg>
+              <span>Surat, Gujarat 395007</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-900/10 text-center">
+        <p class="text-slate-400 text-sm">2024 SD DESIGNER STUDIO. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= MICRO-INTERACTIONS & WHATSAPP BUTTON ============================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+
+    mobileToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      mobileOverlay.classList.toggle('hidden');
+      const isExpanded = mobileToggle.getAttribute('aria-expanded') === 'true';
+      mobileToggle.setAttribute('aria-expanded', !isExpanded);
+    });
+
+    mobileOverlay.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      mobileOverlay.classList.add('hidden');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    });
+
+    // Intersection Observer for Scroll Reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    revealElements.forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+
+    // Floating WhatsApp Button
+    const waDigits = '919316278481';
+    const waUrl = waDigits ? `https://wa.me/${waDigits}` : 'contact.html';
+    
+    const whatsappButton = document.createElement('button');
+    whatsappButton.innerHTML = `
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.5 14.5c-.95 0-1.73-.77-1.73-1.73v-3.5c0-.95.78-1.73 1.73-1.73h3.5c.95 0 1.73.77 1.73 1.73v3.5c0 .95-.78 1.73-1.73 1.73h-3.5zm-4.5 0c-.95 0-1.73-.77-1.73-1.73v-3.5c0-.95.78-1.73 1.73-1.73h3.5c.95 0 1.73.78 1.73 1.73v3.5c0 .95-.78 1.73-1.73 1.73h-3.5zm5.66-5.33h-3.5c-.95 0-1.73.78-1.73 1.73v3.5c0 .95.78 1.73 1.73 1.73h3.5c.95 0 1.73-.77 1.73-1.73v-3.5c0-.95-.78-1.73-1.73-1.73zM21 15h-3.5c-.83 0-1.5.67-1.5 1.5v3.5c0 .83.67 1.5 1.5 1.5h3.5c.83 0 1.5-.67 1.5-1.5v-3.5c0-.83-.67-1.5-1.5-1.5zM8.93 5.93c-.66 0-1.2.27-1.73.73l3.5 3.5c.39.39 1.02.39 1.41 0l2.33-2.33c.73-.72.73-1.87 0-2.59zM5.93 8.93c0-.66.27-1.2.73-1.73l3.5-3.5c.39-.39 1.02-.39 1.41 0l2.33 2.33c.72.73.73 1.87 0 2.59z"/>
+      </svg>
+    `;
+    whatsappButton.className = 'fixed bottom-6 right-6 z-50 bg-green-500 text-white p-3 rounded-full hover:bg-green-600 transition-colors shadow-lg';
+    whatsappButton.setAttribute('aria-label', 'Message us on WhatsApp');
+    whatsappButton.href = waUrl;
+    document.body.appendChild(whatsappButton);
+  </script>
+</body>
+</html>

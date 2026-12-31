@@ -1,0 +1,43 @@
+{
+  "niche": "interior design",
+  "tone": "sophisticated, client-centric",
+  "tagline": "Transform your space into a masterpiece",
+  "primary_hex": "#2C3E50",
+  "secondary_hex": "#ECF0F1",
+  "accent_hex": "#E74C3C",
+  "surface_hex": "#FAFAFA",
+  "ink_hex": "#2C3E50",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SD",
+  "services": [
+    {
+      "name": "Residential Design",
+      "short": "End-to-end design for private homes and apartments.",
+      "benefit": "Personalized spaces that reflect your unique lifestyle."
+    },
+    {
+      "name": "Space Planning",
+      "short": "Optimizing layout and flow for functional living.",
+      "benefit": "Maximized usability and seamless room transitions."
+    },
+    {
+      "name": "Color Consultation",
+      "short": "Expert guidance on palettes to set the right mood.",
+      "benefit": "A cohesive color story that enhances your home's value."
+    },
+    {
+      "name": "3D Visualization",
+      "short": "Photorealistic renderings to preview your new design.",
+      "benefit": "Informed decisions before construction begins."
+    },
+    {
+      "name": "Material Sourcing",
+      "short": "Curated selection of finishes and furnishings.",
+      "benefit": "High-quality materials within your specified budget."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
